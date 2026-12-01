@@ -9,12 +9,12 @@ leanOptions = [
 [[require]]
 name = "HexPolyZTheory"
 git = "https://github.com/leanprover/hex-poly-z-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexRoots"
 git = "https://github.com/leanprover/hex-roots.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "mathlib"
